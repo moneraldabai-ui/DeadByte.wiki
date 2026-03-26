@@ -1,7 +1,6 @@
  # DeadBYTE - Advanced File Management and System Control
 
-  ![DeadBYTE Logo](https://raw.githubusercontent.com/moneraldabai-ui/DeadByte/m
-  ain/src/assets/skull/skull.png)
+  ![DeadBYTE Logo](https://raw.githubusercontent.com/moneraldabai-ui/DeadByte/main/src/assets/skull/skull.png)
 
   > **A powerful Windows utility for power users and system administrators**
 
