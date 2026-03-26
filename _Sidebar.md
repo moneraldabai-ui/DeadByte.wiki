@@ -13,10 +13,19 @@
   ## 📚 Documentation
 
   - [[Home]]
-  - [[Installation]]
-  - [[Features]]
-  - [[FAQ]]
-  - [[Troubleshooting]]
+  - [[DeadBYTE - Advanced File Management and System Control]]
+
+  ---
+
+  ## 📖 Sections
+
+  - Overview
+  - Features
+  - Installation
+  - System Requirements
+  - Usage Guide
+  - FAQ
+  - Troubleshooting
 
   ---
 
