@@ -1,225 +1,237 @@
- # DeadBYTE - Advanced File Management and System Control
+<p align="center">
+  <img src="src/assets/skull/skull.png" alt="DeadBYTE Logo" width="120" height="120">
+</p>
+
+<h1 align="center">DeadBYTE</h1>
+
+<p align="center">
+  <strong>Advanced File Management & System Control for Windows</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/moneraldabai-ui/DeadByte/releases/latest">
+    <img src="https://img.shields.io/github/v/release/moneraldabai-ui/DeadByte?style=for-the-badge&color=00d4aa" alt="Latest Release">
+  </a>
+  <a href="https://github.com/moneraldabai-ui/DeadByte/releases">
+    <img src="https://img.shields.io/github/downloads/moneraldabai-ui/DeadByte/total?style=for-the-badge&color=00d4aa" alt="Downloads">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/github/license/moneraldabai-ui/DeadByte?style=for-the-badge&color=00d4aa" alt="License">
+  </a>
+  <a href="https://github.com/moneraldabai-ui/DeadByte/stargazers">
+    <img src="https://img.shields.io/github/stars/moneraldabai-ui/DeadByte?style=for-the-badge&color=00d4aa" alt="Stars">
+  </a>
+</p>
 
-  ![DeadBYTE Logo](https://raw.githubusercontent.com/moneraldabai-ui/DeadByte/main/src/assets/skull/skull.png)
+<p align="center">
+  <a href="#-features">Features</a> •
+  <a href="#-screenshots">Screenshots</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-download">Download</a> •
+  <a href="#-contributing">Contributing</a>
+</p>
 
-  > **A powerful Windows utility for power users and system administrators**
+---
 
-  ---
+## Why DeadBYTE?
 
-  ## 📋 Table of Contents
+Tired of files you can't delete? Processes that won't stop? System clutter slowing you down?
 
-  - [Overview](#overview)
-  - [Features](#features)
-  - [Installation](#installation)
-  - [System Requirements](#system-requirements)
-  - [Usage Guide](#usage-guide)
-  - [FAQ](#faq)
-  - [Troubleshooting](#troubleshooting)
+**DeadBYTE** is a powerful, open-source Windows utility that gives you complete control over your system. Built with Electron for a modern, sleek interface while providing deep system access that other tools can't match.
 
-  ---
+---
 
-  ## Overview
-
-  **DeadBYTE** is a powerful desktop application built with Electron that
-  provides comprehensive file management, system maintenance, and
-  administrative control capabilities.
-
-  Designed for power users and system administrators who need deep access to
-  Windows system operations that standard tools don't provide.
+## ✨ Features
 
-  ### Why DeadBYTE?
+<table>
+<tr>
+<td width="50%">
 
-  | Problem | DeadBYTE Solution |
-  |---------|-------------------|
-  | Files that won't delete | **Force Delete** - Removes locked files |
-  | Unknown file permissions | **Permission Manager** - Full NTFS control |
-  | Slow system performance | **Junk Cleaner** - Remove clutter |
-  | Hidden processes | **Process Manager** - See and kill anything |
-  | Startup bloat | **Startup Manager** - Take control |
+### 🗂️ File Management
+- **Force Delete** - Remove locked/stubborn files
+- **Permission Manager** - View & modify NTFS permissions
+- **Ownership Control** - Take ownership instantly
+- **File Browser** - Navigate all drives seamlessly
 
-  ---
+</td>
+<td width="50%">
 
-  ## Features
+### ⚡ System Control
+- **Process Manager** - Kill any process
+- **Service Manager** - Start/Stop Windows services
+- **Startup Manager** - Control what runs at boot
+- **Real-time Monitoring** - Live system stats
 
-  ### ��️ File Management
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-  | Feature | Description |
-  |---------|-------------|
-  | **File Browser** | Navigate and manage files across all drives with a
-  modern interface |
-  | **Force Delete** | Remove stubborn/locked files that standard deletion
-  can't handle |
-  | **Permission Management** | View and modify NTFS file/folder permissions |
-  | **Ownership Control** | Take ownership of files and folders instantly |
+### 🧹 Maintenance
+- **Junk Cleaner** - Remove temp files & clutter
+- **System Optimizer** - Boost performance
+- **Drive Analyzer** - Visualize disk usage
+- **Auto Maintenance** - Scheduled cleanup
 
-  ### ⚡ System Control
+</td>
+<td width="50%">
+
+### 🔒 Security
+- **Admin Mode** - Full system privileges
+- **Operation Logging** - Track all changes
+- **USB Detection** - Real-time drive monitoring
+- **Auto Updates** - Stay secure & current
+
+</td>
+</tr>
+</table>
 
-  | Feature | Description |
-  |---------|-------------|
-  | **Process Manager** | View and terminate any running process |
-  | **Service Manager** | Start, stop, and configure Windows services |
-  | **Startup Manager** | Control programs that run at Windows startup |
-  | **Real-time Monitoring** | Live CPU, RAM, and disk usage stats |
+---
 
-  ### 🧹 Maintenance
+## 📸 Screenshots
 
-  | Feature | Description |
-  |---------|-------------|
-  | **Junk Cleaner** | Remove temporary files, cache, and system clutter |
-  | **System Optimizer** | Boost system performance |
-  | **Drive Analyzer** | Visualize disk usage and find large files |
-  | **Auto Maintenance** | Schedule automatic cleanup tasks |
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Home Screen" width="800">
+</p>
 
-  ### 🔒 Security & Administration
+<details>
+<summary><b>View More Screenshots</b></summary>
+<br>
+
+| Analyzer | Clean | Files |
+|----------|-------|-------|
+| ![Analyzer](docs/screenshots/analyzer.png) | ![Clean](docs/screenshots/clean.png) | ![Files](docs/screenshots/files.png) |
 
-  | Feature | Description |
-  |---------|-------------|
-  | **Admin Mode** | Full administrator privileges for system access |
-  | **Operation Logging** | Track all operations for auditing |
-  | **USB Detection** | Real-time monitoring of connected drives |
-  | **Auto Updates** | Built-in update checker keeps you current |
+| Settings | Maintenance |
+|----------|-------------|
+| ![Settings](docs/screenshots/settings.png) | ![Maintenance](docs/screenshots/maintenance.png) |
 
-  ---
+</details>
 
-  ## Installation
+---
 
-  ### Method 1: Installer (Recommended)
+## 📥 Download
 
-  1. Download the latest installer from
-  [Releases](https://github.com/moneraldabai-ui/DeadByte/releases/latest)
-  2. Run `DeadBYTE-x.x.x-win-x64.exe`
-  3. Follow the installation wizard
-  4. Launch from Desktop or Start Menu
+### Latest Release: v1.0.2
 
-  ### Method 2: Portable Version
+| Type | Download | Description |
+|------|----------|-------------|
+| **Installer** | [DeadBYTE-1.0.2-win-x64.exe](https://github.com/moneraldabai-ui/DeadByte/releases/download/v1.0.2/DeadBYTE-1.0.2-win-x64.exe) | Recommended - Full installation |
+| **Portable** | [DeadBYTE-1.0.2-Portable.exe](https://github.com/moneraldabai-ui/DeadByte/releases/download/v1.0.2/DeadBYTE-1.0.2-Portable.exe) | No installation required |
 
-  1. Download `DeadBYTE-x.x.x-Portable.exe` from
-  [Releases](https://github.com/moneraldabai-ui/DeadByte/releases/latest)
-  2. Run directly - no installation needed
-  3. Can be run from USB drive
+> **Requirements:** Windows 10/11 (64-bit) • Administrator privileges
 
-  ### Method 3: Build from Source
+---
 
-  ```bash
-  git clone https://github.com/moneraldabai-ui/DeadByte.git
-  cd DeadByte
-  npm install
-  npm start
+## 🚀 Installation
 
-  ---
-  System Requirements
-  ┌─────────────┬─────────────────────┐
-  │ Requirement │       Minimum       │
-  ├─────────────┼─────────────────────┤
-  │ OS          │ Windows 10 (64-bit) │
-  ├─────────────┼─────────────────────┤
-  │ RAM         │ 4 GB                │
-  ├─────────────┼─────────────────────┤
-  │ Disk Space  │ 500 MB              │
-  ├─────────────┼─────────────────────┤
-  │ Privileges  │ Administrator       │
-  └─────────────┴─────────────────────┘
-  Recommended
+### Option 1: Download Release (Recommended)
+1. Download the [latest installer](https://github.com/moneraldabai-ui/DeadByte/releases/latest)
+2. Run `DeadBYTE-1.0.2-win-x64.exe`
+3. Follow installation wizard
+4. Launch DeadBYTE from desktop/Start menu
 
-  - Windows 11 (64-bit)
-  - 8 GB RAM
-  - SSD for best performance
+### Option 2: Build from Source
+```bash
+# Clone repository
+git clone https://github.com/moneraldabai-ui/DeadByte.git
+cd DeadByte
 
-  ---
-  Usage Guide
+# Install dependencies
+npm install
 
-  Force Deleting Files
+# Run application
+npm start
 
-  1. Navigate to Files tab
-  2. Browse to the locked file
-  3. Right-click → Force Delete
-  4. Confirm the operation
+# Build installer
+npm run build
+```
 
-  ⚠️ Warning: Force deleted files cannot be recovered from Recycle Bin
+---
 
-  Managing Permissions
+## 🛠️ Tech Stack
 
-  1. Select a file or folder
-  2. Click Permissions button
-  3. View current ACL entries
-  4. Modify as needed
-  5. Click Apply
+| Technology | Purpose |
+|------------|---------|
+| ![Electron](https://img.shields.io/badge/Electron-35.7.5-47848F?style=flat-square&logo=electron&logoColor=white) | Desktop Framework |
+| ![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat-square&logo=node.js&logoColor=white) | Backend Services |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Application Logic |
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | UI Structure |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Styling |
 
-  Cleaning Junk Files
+---
 
-  1. Go to Clean tab
-  2. Select scan mode (Quick/Deep)
-  3. Click Scan
-  4. Review found items
-  5. Click Clean to remove
+## 📁 Project Structure
 
-  Managing Startup Programs
+```
+DeadBYTE/
+├── electron.js          # Main process
+├── preload.js           # IPC bridge
+├── src/
+│   ├── index.html       # Application UI
+│   ├── main.js          # Renderer logic
+│   ├── styles/          # CSS stylesheets
+│   └── assets/          # Icons & images
+├── backend/
+│   ├── fileService.js        # File operations
+│   ├── processService.js     # Process management
+│   ├── forceDeleteService.js # Force delete
+│   ├── junkService.js        # Cleanup
+│   └── ...                   # Other services
+└── installer/           # Build scripts
+```
 
-  1. Open Maintain → Startup
-  2. View all startup entries
-  3. Toggle ON/OFF as needed
-  4. Changes take effect on next boot
+---
 
-  ---
-  FAQ
+## 🤝 Contributing
 
-  Is DeadBYTE safe to use?
+Contributions are welcome! Here's how you can help:
 
-  Yes! DeadBYTE is open-source and you can review all code on GitHub. It
-  requires admin privileges because it performs system-level operations.
+1. **Fork** the repository
+2. **Create** a feature branch (`git checkout -b feature/amazing-feature`)
+3. **Commit** changes (`git commit -m 'Add amazing feature'`)
+4. **Push** to branch (`git push origin feature/amazing-feature`)
+5. **Open** a Pull Request
 
-  Will this delete important system files?
+### Ideas for Contribution
+- [ ] Dark/Light theme toggle
+- [ ] Multi-language support
+- [ ] Registry cleaner
+- [ ] Duplicate file finder
+- [ ] Disk defragmentation
 
-  DeadBYTE includes safeguards against deleting critical Windows files.
-  However, use Force Delete carefully - it can remove any file.
+---
 
-  Does it work on Windows 7/8?
+## 📜 License
 
-  DeadBYTE is designed for Windows 10/11. Older versions may work but are not
-  supported.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
-  Is it free?
+---
 
-  Yes, DeadBYTE is 100% free and open-source under the MIT License.
+## 👤 Author
 
-  How do I update?
+**M. O. N. E. R**
 
-  DeadBYTE checks for updates automatically. You can also manually check in
-  Settings → Check for Updates.
+- GitHub: [@moneraldabai-ui](https://github.com/moneraldabai-ui)
+- Email: moner.aldabai@gmail.com
 
-  ---
-  Troubleshooting
+---
 
-  App won't start
+## ⭐ Support
 
-  1. Run as Administrator
-  2. Check Windows Defender isn't blocking it
-  3. Try the Portable version
+If you find DeadBYTE useful, please consider:
 
-  Force Delete not working
+- **Starring** this repository ⭐
+- **Sharing** with others who might benefit
+- **Reporting** bugs or suggesting features
 
-  1. Close any programs using the file
-  2. Try ending related processes first
-  3. Reboot and try immediately after
+---
 
-  High memory usage
+<p align="center">
+  Made with ❤️ for Windows power users
+</p>
 
-  1. Close other applications
-  2. Reduce scan depth in settings
-  3. Restart the application
-
-  Updates failing
-
-  1. Check internet connection
-  2. Disable VPN temporarily
-  3. Download manually from GitHub Releases
-
-  ---
-  Support
-
-  - Issues: https://github.com/moneraldabai-ui/DeadByte/issues
-  - Email: moner.aldabai@gmail.com
-  - GitHub: https://github.com/moneraldabai-ui
-
-  ---
-  Version: 1.0.2 | License: MIT | Author: M. O. N. E. R
+<p align="center">
+  <a href="https://github.com/moneraldabai-ui/DeadByte/issues">Report Bug</a> •
+  <a href="https://github.com/moneraldabai-ui/DeadByte/issues">Request Feature</a>
+</p>
